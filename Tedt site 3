@@ -1,0 +1,275 @@
+brazzers-clone/
+├── index.php
+├── login.php
+├── assets/
+    └── style.css
+    └── logo.png   (download or create a similar black/red "Brazzers" logo)
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: #0a0a0a;
+    color: #fff;
+    line-height: 1.4;
+}
+
+header {
+    background: #000;
+    padding: 15px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 3px solid #e60012;
+}
+
+.logo {
+    font-size: 32px;
+    font-weight: bold;
+    color: #e60012;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #e60012;
+}
+
+.hero {
+    height: 70vh;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://picsum.photos/id/1015/1920/1080') center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+}
+
+.hero-content h1 {
+    font-size: 4rem;
+    margin-bottom: 20px;
+    text-shadow: 0 0 20px #e60012;
+}
+
+.hero-content p {
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+}
+
+.btn {
+    background: #e60012;
+    color: #fff;
+    padding: 15px 40px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #ff1a2e;
+}
+
+.section {
+    padding: 60px 40px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    color: #e60012;
+}
+
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 25px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.video-card {
+    background: #1a1a1a;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.video-card:hover {
+    transform: scale(1.05);
+}
+
+.video-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.video-info {
+    padding: 15px;
+}
+
+.video-info h3 {
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+}
+
+.video-info p {
+    font-size: 0.9rem;
+    color: #aaa;
+}
+
+footer {
+    background: #000;
+    padding: 40px;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #666;
+}
+<?php
+session_start();
+$isLoggedIn = isset($_SESSION['user']);
+?>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brazzers - The Best in Adult Entertainment</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">BRAZZERS</div>
+    <nav>
+        <a href="#">Videos</a>
+        <a href="#">Models</a>
+        <a href="#">Live</a>
+        <a href="#">Categories</a>
+        <?php if ($isLoggedIn): ?>
+            <a href="logout.php">Logout</a>
+        <?php else: ?>
+            <a href="login.php">Join Now</a>
+        <?php endif; ?>
+    </nav>
+</header>
+
+<div class="hero">
+    <div class="hero-content">
+        <h1>THE BEST HARDCORE PORN</h1>
+        <p>Unlimited access to thousands of exclusive scenes</p>
+        <button class="btn" onclick="window.location.href='login.php'">GET INSTANT ACCESS – ONLY $1 FIRST MONTH</button>
+    </div>
+</div>
+
+<div class="section">
+    <h2>Featured Videos</h2>
+    <div class="video-grid">
+        <!-- Fake video cards – replace thumbnails & links with yours -->
+        <div class="video-card">
+            <img src="https://picsum.photos/id/1015/400/225" alt="Scene 1">
+            <div class="video-info">
+                <h3>Big Tit Office Secretary Gets Fucked</h3>
+                <p>24:51 • 1.2M views</p>
+            </div>
+        </div>
+        <div class="video-card">
+            <img src="https://picsum.photos/id/201/400/225" alt="Scene 2">
+            <div class="video-info">
+                <h3>Stepmom Caught Me Jerking – Now She Joins</h3>
+                <p>32:10 • 890K views</p>
+            </div>
+        </div>
+        <div class="video-card">
+            <img src="https://picsum.photos/id/301/400/225" alt="Scene 3">
+            <div class="video-info">
+                <h3>Lesbian Pool Party Turns Wild</h3>
+                <p>28:45 • 1.5M views</p>
+            </div>
+        </div>
+        <div class="video-card">
+            <img src="https://picsum.photos/id/401/400/225" alt="Scene 4">
+            <div class="video-info">
+                <h3>Gym Trainer Punishes Tight Teen</h3>
+                <p>41:22 • 670K views</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="section" style="background:#111;">
+    <h2>Why Join Brazzers?</h2>
+    <p style="text-align:center; max-width:800px; margin:0 auto 40px; font-size:1.2rem;">
+        1000s of HD scenes • New videos daily • Watch on any device • Cancel anytime
+    </p>
+    <div style="text-align:center;">
+        <button class="btn" onclick="window.location.href='login.php'">START YOUR MEMBERSHIP NOW</button>
+    </div>
+</div>
+
+<footer>
+    &copy; 2026 YourSiteName.com – All Rights Reserved<br>
+    This is a demo for testing purposes only.
+</footer>
+
+</body>
+</html>
+
+<?php
+session_start();
+if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+    // Fake login – in real version, check your database + Epoch webhook
+    $_SESSION['user'] = 'member';
+    header("Location: index.php");
+    exit;
+}
+?>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login / Join – Brazzers</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body style="display:flex; align-items:center; justify-content:center; min-height:100vh; background:#0a0a0a;">
+
+<div style="background:#1a1a1a; padding:40px; border-radius:12px; width:420px; border:2px solid #e60012;">
+    <h2 style="text-align:center; color:#e60012; margin-bottom:30px;">JOIN BRAZZERS</h2>
+    
+    <form method="POST">
+        <input type="email" placeholder="Email" style="width:100%; padding:15px; margin:10px 0; background:#333; border:none; color:#fff; border-radius:4px;" required>
+        <input type="password" placeholder="Password" style="width:100%; padding:15px; margin:10px 0; background:#333; border:none; color:#fff; border-radius:4px;" required>
+        
+        <button type="submit" class="btn" style="width:100%; margin-top:20px;">LOGIN / CREATE ACCOUNT</button>
+    </form>
+    
+    <p style="text-align:center; margin-top:25px; color:#aaa;">
+        First month only $1 • Cancel anytime
+    </p>
+</div>
+
+</body>
+</html>
+
+
+
